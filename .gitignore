@@ -232,3 +232,6 @@ data/chunks.jsonl
 .vscode/
 .idea/
 .DS_Store
+
+# Local editor/assistant notes
+CLAUDE.md
